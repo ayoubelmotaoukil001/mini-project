@@ -8,15 +8,15 @@ int main ()
     do
     {
          printf("write the first note\n") ;
-    scanf("%d",note1) ;
+    scanf("%d",&note1) ;
      printf("write the second note\n") ;
-      scanf("%d",note2) ;
+      scanf("%d",&note2) ;
       printf("write the third note\n") ;
-       scanf("%d",note3) ;
+       scanf("%d",&note3) ;
        printf("write the fourth note\n") ;
         scanf("%d",&note4) ;
         printf("write the fifth note\n") ;
-         scanf("%d",note5) ;
+         scanf("%d",&note5) ;
          
          printf("note= %d\n",note1);
          printf("note= %d\n",note2);
